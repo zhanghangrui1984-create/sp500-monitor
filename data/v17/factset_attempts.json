@@ -12,7 +12,7 @@
     "error": "factset_20260821: HTTP 404; factset_20260821A: HTTP 404; factset_20260821B: HTTP 404; factset_20260820: HTTP 404; factset_20260820A: HTTP 404; factset_20260820B: HTTP 404; factset_20260819: HTTP 404; factset_20260819A: HTTP 404; factset_20260819B: HTTP 404"
   },
   "2026-11-27": {
-    "checked_on": "2026-11-27 00:00:00",
+    "checked_on": "2026-11-30 00:00:00",
     "error": "factset_20261127: HTTP 404; factset_20261127A: HTTP 404; factset_20261127B: HTTP 404; factset_20261126: HTTP 404; factset_20261126A: HTTP 404; factset_20261126B: HTTP 404; factset_20261125: HTTP 404; factset_20261125A: HTTP 404; factset_20261125B: HTTP 404"
   }
 }

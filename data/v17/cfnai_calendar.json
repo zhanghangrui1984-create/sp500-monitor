@@ -1,60 +1,60 @@
 {
   "rows": [
     {
-      "published_on": "2025-12-22",
-      "observed_on": "2025-09-01"
-    },
-    {
-      "published_on": "2026-01-26",
-      "observed_on": "2025-11-01"
-    },
-    {
-      "published_on": "2026-02-23",
-      "observed_on": "2026-01-01"
-    },
-    {
-      "published_on": "2026-03-23",
-      "observed_on": "2026-02-01"
-    },
-    {
-      "published_on": "2026-04-23",
-      "observed_on": "2026-03-01"
-    },
-    {
-      "published_on": "2026-05-26",
-      "observed_on": "2026-04-01"
-    },
-    {
-      "published_on": "2026-06-25",
-      "observed_on": "2026-05-01"
-    },
-    {
-      "published_on": "2026-07-23",
-      "observed_on": "2026-06-01"
-    },
-    {
-      "published_on": "2026-08-24",
-      "observed_on": "2026-07-01"
-    },
-    {
-      "published_on": "2026-09-21",
-      "observed_on": "2026-08-01"
-    },
-    {
-      "published_on": "2026-10-26",
-      "observed_on": "2026-09-01"
-    },
-    {
-      "published_on": "2026-11-23",
-      "observed_on": "2026-10-01"
-    },
-    {
       "published_on": "2026-12-21",
       "observed_on": "2026-11-01"
+    },
+    {
+      "published_on": "2027-01-25",
+      "observed_on": "2026-12-01"
+    },
+    {
+      "published_on": "2027-02-22",
+      "observed_on": "2027-01-01"
+    },
+    {
+      "published_on": "2027-03-22",
+      "observed_on": "2027-02-01"
+    },
+    {
+      "published_on": "2027-04-26",
+      "observed_on": "2027-03-01"
+    },
+    {
+      "published_on": "2027-05-24",
+      "observed_on": "2027-04-01"
+    },
+    {
+      "published_on": "2027-06-24",
+      "observed_on": "2027-05-01"
+    },
+    {
+      "published_on": "2027-07-26",
+      "observed_on": "2027-06-01"
+    },
+    {
+      "published_on": "2027-08-23",
+      "observed_on": "2027-07-01"
+    },
+    {
+      "published_on": "2027-09-27",
+      "observed_on": "2027-08-01"
+    },
+    {
+      "published_on": "2027-10-25",
+      "observed_on": "2027-09-01"
+    },
+    {
+      "published_on": "2027-11-22",
+      "observed_on": "2027-10-01"
+    },
+    {
+      "published_on": "2027-12-20",
+      "observed_on": "2027-11-01"
     }
   ],
   "source_url": "https://www.chicagofed.org/research/data/data-release-calendar",
-  "sha256": "cb6c23e4a3a57836194de04dab386db6d8b7e03ad5d5316c2d61b1054a87c33b",
-  "raw_file": "data/v17/raw/cfnai_calendar_cb6c23e4a3a57836.bin",
-  "retrieved_at": "2026-12-10T10:35:06.844753+00:00"
+  "sha256": "4b2209691b45b91e092ae253b72e4326346223c677584acd2c76a40b529efafc",
+  "raw_file": "data/v17/raw/cfnai_calendar_4b2209691b45b91e.bin",
+  "retrieved_at": "2026-12-11T11:39:42.176601+00:00"
 }

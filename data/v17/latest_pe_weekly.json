@@ -34457,5 +34457,22 @@
     "E_8w": 406.5633507853403,
     "P_Avg_260w": 19.788866187324697,
     "P_Std_260w": 1.984627850492926
+  },
+  {
+    "week": "2026-12-07T00:00:00",
+    "effective_on": "2026-12-14",
+    "published_on": "2026-12-11",
+    "data_asof": "2026-12-10",
+    "E": 424.49216867469875,
+    "P": 16.6,
+    "source": "FactSet",
+    "source_url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf",
+    "source_vintage": null,
+    "publication_basis": "actual_publication",
+    "original_report_id": null,
+    "E_4w": 414.8852459016393,
+    "E_8w": 407.5821052631579,
+    "P_Avg_260w": 19.771173879632386,
+    "P_Std_260w": 1.9924876671700558
   }
 ]

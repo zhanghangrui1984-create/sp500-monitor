@@ -7,7 +7,7 @@ from pandas.tseries.offsets import CustomBusinessDay
 from pandas.tseries.holiday import USFederalHolidayCalendar
 from model.financial_factors import calculate_fcs, weekly_fcs
 
-POLICY_VERSION='live-data-20261105-cpi-gap1-fcs14d'
+POLICY_VERSION='live-data-20261216-fred-index-backup'
 FCS_MAX_AGE_DAYS=14
 CFNAI_CALENDAR_URL='https://www.chicagofed.org/research/data/data-release-calendar'
 CPI_GAP_POLICY='single_missing_month_adjacent_original_mean'

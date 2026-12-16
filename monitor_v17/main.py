@@ -23,13 +23,15 @@ def generate(now=None,offline=False):
     completed=schedule.index[pd.to_datetime(schedule['close'],utc=True)+pd.Timedelta(minutes=60)<=now]
     if len(completed)==0:raise ValueError('No completed equity session')
     asof=completed[-1].tz_localize(None) if completed.tz is not None else completed[-1]
+    sessions=cal.sessions_in_range('1957-01-02',asof).tz_localize(None)
     if offline:
         data={}
         metadata=json.loads((DATA/'source_metadata.json').read_text(encoding='utf8'))
         for k,meta in metadata.items():data[k]=(pd.read_csv(DATA/(k.replace('^','')+'.csv'),index_col=0,parse_dates=[0]).iloc[:,0],meta)
-        errors={};facts=json.loads((DATA/'factset_reports.json').read_text(encoding='utf8'));fact_errors=[]
+        errors={k:m.get('fetch_error','unavailable') for k,m in metadata.items() if m.get('source_status')=='fetch_failed_using_cache'}
+        facts=json.loads((DATA/'factset_reports.json').read_text(encoding='utf8'));fact_errors=[]
     else:
-        data,errors=collect(asof);facts,fact_errors=factset(asof)
+        data,errors=collect(asof,sessions);facts,fact_errors=factset(asof)
         write_json(DATA/'source_metadata.json',{k:v[1] for k,v in data.items()})
         from .shared_daily import publish as publish_shared
         publish_shared(DATA,data,errors,asof)
@@ -40,6 +42,8 @@ def generate(now=None,offline=False):
     required=['price_'+t for t in ['^GSPC','^VIX','^NDX','XLF','SPY','XLY','XLI','XLB','XLP','XLV','XLU']]+list(MACROS)
     missing=[k for k in required if k not in data]
     if missing:raise RuntimeError('必需来源尚无可用历史：'+', '.join(missing))
+    if 'price_^GSPC' in errors:
+        raise RuntimeError(f'标普 {asof.date()} 收盘序列未通过 Yahoo 和 FRED 核验，停止计算价格分位')
     seed=pd.read_csv(BASE/'seed/spx.csv',index_col=0,parse_dates=[0]).iloc[:,0]
     # The complete accepted warmup is immutable; append post-horizon raw index closes.
     current=data['price_^GSPC'][0];spx=pd.concat([seed,current.loc[current.index>seed.index[-1]]]).loc[:asof]
@@ -47,7 +51,6 @@ def generate(now=None,offline=False):
     if not new_sessions.isin(spx.dropna().index).all() or spx.index[-1]!=asof:
         raise RuntimeError('标普最新收盘或历史连续交易日缺失，停止计算价格分位')
     etfs=pd.concat({t:data['price_'+t][0] for t in ['XLF','SPY','XLY','XLI','XLB','XLP','XLV','XLU']},axis=1)
-    sessions=cal.sessions_in_range('1957-01-02',asof).tz_localize(None)
     a,episodes=market_features(spx,data['price_^VIX'][0],data['price_^NDX'][0],etfs,sessions)
     if not offline:
         common=a.loc[etfs.index.min():,['FSC','FSC_1Y','FSX','CYCDEF_ratio','CYCDEF_change_pct']].copy()
@@ -63,6 +66,8 @@ def generate(now=None,offline=False):
         dest=mapping[k]
         prior=meta.get(dest,{}).get('components',{})
         meta[dest]=dict(m,components=dict(prior,**{k:m}))
+        if m.get('source_status')=='fred_fallback':
+            warnings.append(f"{dest} 的 Yahoo 数据不完整，已用 FRED {m['series_id']} 补齐 {len(m['fred_dates'])} 个交易日的收盘价。")
         if k in errors:
             if k in ('DCPF3M','DTB3','CFNAIDIFF'):
                 warnings.append(f'{k}：本次获取失败，沿用已取得的数据并显示原日期。')

@@ -13,6 +13,7 @@ from .data_policy import CFNAI_CALENDAR_URL, parse_cfnai_calendar
 BASE=Path(__file__).resolve().parents[1]
 DATA=BASE/'data/v17';RAW=DATA/'raw'
 MACROS=('NFCI','CFNAIDIFF','PERMIT','CPIAUCSL','DGS10','DGS2','DCPF3M','DTB3')
+INDEX_FRED={'^GSPC':'SP500','^NDX':'NASDAQ100','^VIX':'VIXCLS'}
 MONTHS='January February March April May June July August September October November December'
 FACTSET_BASE='https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/'
 
@@ -20,16 +21,19 @@ def write_json(path,data):
     path=Path(path);path.parent.mkdir(parents=True,exist_ok=True)
     temp=path.with_suffix(path.suffix+'.tmp');temp.write_text(json.dumps(data,ensure_ascii=False,indent=2,allow_nan=False),encoding='utf8');temp.replace(path)
 
-def request(url,key,attempts=3,validate=None):
+def save_evidence(body,key):
     RAW.mkdir(parents=True,exist_ok=True)
+    digest=hashlib.sha256(body).hexdigest()
+    path=RAW/(key+'_'+digest[:16]+'.bin');path.write_bytes(body)
+    return {'sha256':digest,'raw_file':path.relative_to(BASE).as_posix(),
+            'retrieved_at':datetime.now(timezone.utc).isoformat()}
+
+def request(url,key,attempts=3,validate=None):
     for attempt in range(attempts):
         try:
             with urlopen(Request(url,headers={'User-Agent':'Mozilla/5.0 (SP500 research monitor)'}),timeout=25) as r:body=r.read()
             if validate is not None:validate(body)
-            digest=hashlib.sha256(body).hexdigest()
-            path=RAW/(key+'_'+digest[:16]+'.bin');path.write_bytes(body)
-            return body,{'sha256':digest,'raw_file':str(path.relative_to(BASE)),
-                         'retrieved_at':datetime.now(timezone.utc).isoformat()}
+            return body,save_evidence(body,key)
         except HTTPError as e:
             if e.code in (400,401,403,404) or attempt==attempts-1:raise RuntimeError(f'{key}: HTTP {e.code}') from None
         except Exception as e:
@@ -42,10 +46,12 @@ def parse_yahoo(raw,ticker,end,adjusted=False,now=None):
     result=json.loads(raw)['chart']
     if result.get('error') or not result.get('result'):raise ValueError('Yahoo chart error')
     obj=result['result'][0];q=obj['indicators'];day=pd.Timestamp(end).normalize()
+    if ticker in INDEX_FRED and obj['meta'].get('symbol')!=ticker:
+        raise ValueError('Yahoo index symbol mismatch')
     vals=q['adjclose'][0]['adjclose'] if adjusted else q['quote'][0]['close']
     idx=pd.to_datetime(obj['timestamp'],unit='s',utc=True).tz_convert('America/New_York').tz_localize(None).normalize()
     s=pd.Series(vals,index=idx,dtype=float).sort_index().loc[:day]
-    if s.index.has_duplicates or s.empty or ((s<=0)&s.notna()).any():raise ValueError('Invalid price series '+ticker)
+    if s.index.has_duplicates or s.empty or (s<=0).any() or np.isinf(s).any():raise ValueError('Invalid price series '+ticker)
     evidence={}
     if pd.isna(s.get(day,np.nan)):
         meta=obj['meta'];stamp=pd.Timestamp(meta.get('regularMarketTime',0),unit='s',tz='UTC')
@@ -82,6 +88,84 @@ def validate_fred(body):
         raise ValueError('FRED observations missing')
     if len(obj['observations'])!=obj.get('count'):raise ValueError('FRED pagination not exhausted')
     return obj
+
+def parse_fred_closes(body,dates):
+    """Only actual positive closes for the requested sessions. No carry or interpolation."""
+    rows=validate_fred(body)['observations']
+    index=pd.to_datetime([r['date'] for r in rows],format='%Y-%m-%d')
+    if index.has_duplicates or index.hasnans or not index.is_monotonic_increasing:
+        raise ValueError('Invalid FRED close dates')
+    values=pd.Series([r['value'] for r in rows],index=index)
+    selected=pd.to_numeric(values.reindex(dates),errors='coerce').astype(float)
+    if not np.isfinite(selected).all() or (selected.round(2)<=0).any():
+        raise ValueError('Missing or invalid FRED close')
+    return selected
+
+def fred_closes(ticker,dates):
+    series=INDEX_FRED[ticker]
+    key=os.environ.get('FRED_API_KEY')
+    if not key:raise RuntimeError('FRED_API_KEY is not configured')
+    # An index close may be posted on FRED the next day. Bound observation
+    # dates, but allow the latest published release, unlike macro vintages.
+    args=dict(series_id=series,api_key=key,file_type='json',limit=100000,
+              observation_start=str(dates[0].date()),observation_end=str(dates[-1].date()))
+    raw,meta=request('https://api.stlouisfed.org/fred/series/observations?'+urlencode(args),
+                     'fred_'+series,validate=lambda b:parse_fred_closes(b,dates))
+    meta.update(series_id=series,source_url='https://fred.stlouisfed.org/series/'+series,
+                vintage_asof=json.loads(raw).get('realtime_start'))
+    return parse_fred_closes(raw,dates),meta
+
+def cached_history(ticker,day):
+    """Use only prior dated values. Bad or absent history calls for a full FRED window."""
+    cache=DATA/('price_'+ticker[1:]+'.csv')
+    try:
+        body=cache.read_bytes()
+        frame=pd.read_csv(io.BytesIO(body),index_col='date',parse_dates=['date'])
+        if (not frame.index.is_unique or not isinstance(frame.index,pd.DatetimeIndex)
+                or frame.index.tz is not None or frame.index.hasnans):
+            raise ValueError('Invalid cached dates')
+        prior=pd.to_numeric(frame['value'],errors='coerce')
+        prices=prior.loc[(prior.index<day)&np.isfinite(prior)&(prior>0)]
+    except (OSError,ValueError,KeyError):
+        return pd.Series(dtype=float),None
+    proof=save_evidence(body,'history_'+ticker[1:])
+    proof['kind']='previous_price_csv'
+    proof['captured_at']=proof.pop('retrieved_at')
+    return prices,proof
+
+def index_close(ticker,sessions):
+    """Keep verified primary history. Fetch only the missing session closes from FRED."""
+    start='2015-01-01' if ticker=='^VIX' else '2023-01-01'
+    day=sessions[-1]
+    dates=sessions[sessions>=pd.Timestamp(start)]
+    try:
+        prices,primary=yahoo(ticker,start,str(day.date()))
+    except (RuntimeError,ValueError,OSError) as exc:
+        reason=safe_source_error(exc)
+        prices,primary=cached_history(ticker,day)
+    else:
+        if prices.reindex(dates).notna().all():
+            return prices,primary
+        reason='Yahoo history missing sessions'
+        primary=dict(primary,kind='yahoo')
+    merged=prices.reindex(dates)
+    missing=dates[merged.isna()]
+    try:
+        backup,proof=fred_closes(ticker,missing)
+    except (RuntimeError,ValueError,OSError) as exc:
+        raise RuntimeError(f'{ticker} Yahoo ({reason}), FRED {INDEX_FRED[ticker]} ({safe_source_error(exc)})') from None
+    merged.loc[missing]=backup.round(2)
+    meta=dict(proof,source_status='fred_fallback',adjusted=False,observed_on=str(day.date()),
+              close_provider='FRED' if day in missing else 'Yahoo',primary_error=reason,
+              fred_dates=missing.strftime('%Y-%m-%d').tolist(),primary_evidence=primary)
+    return merged,meta
+
+def safe_source_error(exc):
+    # Never publish a URL, credential, or arbitrary upstream response.
+    match=re.search(r'HTTP [0-9]{3}\b',str(exc))
+    if match:return match.group()
+    match=re.fullmatch(r'(?:yahoo|fred)_\w+: (\w+Error)',str(exc))
+    return match.group(1) if match else type(exc).__name__
 
 def cfnai_calendar():
     path=DATA/'cfnai_calendar.json'
@@ -177,11 +261,17 @@ def factset(asof):
     rows=sorted(bydate.values(),key=lambda r:r['published_on']);write_json(path,rows);write_json(attempted_path,attempts)
     return rows,errors
 
-def collect(asof):
+def collect(asof,sessions=None):
     """Fetch independent sources concurrently, surface each failed source explicitly."""
     DATA.mkdir(parents=True,exist_ok=True);asof=str(pd.Timestamp(asof).date())
-    jobs={f'price_{t}':lambda t=t:yahoo(t,'2015-01-01' if t=='^VIX' else '2023-01-01',asof,t[0]!='^')
-          for t in ['^GSPC','^VIX','^NDX','XLF','SPY','XLY','XLI','XLB','XLP','XLV','XLU']}
+    if sessions is None:
+        import exchange_calendars as xc
+        cal=xc.get_calendar('XNYS',start='2014-12-01',end=str((pd.Timestamp(asof)+pd.Timedelta(days=7)).date()))
+        sessions=cal.sessions_in_range('2015-01-01',asof).tz_localize(None)
+    if sessions[-1]!=pd.Timestamp(asof):raise ValueError('Index calendar does not end on requested session')
+    jobs={f'price_{t}':lambda t=t:index_close(t,sessions) for t in INDEX_FRED}
+    jobs.update({f'price_{t}':lambda t=t:yahoo(t,'2023-01-01',asof,True)
+                 for t in ['XLF','SPY','XLY','XLI','XLB','XLP','XLV','XLU']})
     jobs.update({s:lambda s=s:fred(s,asof) for s in MACROS})
     results={};errors={}
     metadata_path=DATA/'source_metadata.json'
@@ -195,8 +285,10 @@ def collect(asof):
             if error:
                 errors[k]=error
                 if cache.exists():
-                    frame=pd.read_csv(cache,index_col=0,parse_dates=[0])
-                    results[k]=(frame.iloc[:,0],dict(previous.get(k,{}),source_status='fetch_failed_using_cache'))
+                    try:frame=pd.read_csv(cache,index_col=0,parse_dates=[0])
+                    except (OSError,ValueError):continue
+                    if not len(frame.columns):continue
+                    results[k]=(frame.iloc[:,0],dict(previous.get(k,{}),source_status='fetch_failed_using_cache',fetch_error=error))
                 continue
             series,meta=result;series.rename('value').to_csv(cache,index_label='date');results[k]=result
     return results,errors

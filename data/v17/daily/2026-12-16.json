@@ -1,0 +1,12 @@
+{
+  "model_version": "hybrid-pe-split-financial-exit-v17-20261016",
+  "status": "failed",
+  "asof": "未知",
+  "generated_at": "2026-12-16T09:55:30.540057+00:00",
+  "fatal_error": "RuntimeError: 标普最新收盘或历史连续交易日缺失，停止计算价格分位",
+  "decision": "本次模型未完成有效计算，维持原状态。",
+  "warnings": [
+    "请检查工作流和数据源；本报告不代表无触发。"
+  ],
+  "report_format_version": "concise-docx-v1-20261103"
+}

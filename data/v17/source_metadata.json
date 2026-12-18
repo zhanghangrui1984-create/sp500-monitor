@@ -1,178 +1,210 @@
 {
   "price_^GSPC": {
-    "sha256": "04cb7a23531c092278fa90aef0c48cd9f4f827ee0b00488271eee35af3e02198",
-    "raw_file": "data/v17/raw/yahoo_GSPC_04cb7a23531c0922.bin",
-    "retrieved_at": "2026-12-17T02:38:13.524058+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1672531200&period2=1797465600&interval=1d&events=history",
-    "observed_on": "2026-12-16",
+    "sha256": "edd3dc6e2df0163ee369749247db00911517bc3e766d8f04c73ec0854f4c7a9a",
+    "raw_file": "data/v17/raw/yahoo_GSPC_edd3dc6e2df0163e.bin",
+    "retrieved_at": "2026-12-18T01:37:06.248167+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1672531200&period2=1797552000&interval=1d&events=history",
+    "observed_on": "2026-12-17",
     "adjusted": false
   },
   "price_^NDX": {
-    "sha256": "146dcce0f6f99f95f23c7d3e65853654fd30619996a6d3ded6fa13c335c44045",
-    "raw_file": "data/v17/raw/yahoo_NDX_146dcce0f6f99f95.bin",
-    "retrieved_at": "2026-12-17T02:38:13.535575+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?period1=1672531200&period2=1797465600&interval=1d&events=history",
-    "observed_on": "2026-12-16",
+    "sha256": "24125476e9448949516f883809a1d32b2786f2275869798fc8d63a3c8b4c03c3",
+    "raw_file": "data/v17/raw/yahoo_NDX_24125476e9448949.bin",
+    "retrieved_at": "2026-12-18T01:37:06.281027+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?period1=1672531200&period2=1797552000&interval=1d&events=history",
+    "observed_on": "2026-12-17",
     "adjusted": false
   },
   "price_^VIX": {
-    "sha256": "b23ee6700c83b314f388778b0eb489604ca87e97940cb8eeed89e2677ba74d7d",
-    "raw_file": "data/v17/raw/yahoo_VIX_b23ee6700c83b314.bin",
-    "retrieved_at": "2026-12-17T02:38:13.457206+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1420070400&period2=1797465600&interval=1d&events=history",
-    "observed_on": "2026-12-16",
+    "sha256": "9daf6d621c6d44708ce6d2af191d6c0684d768e2cc8ea35b941d479cf1a5fb1a",
+    "raw_file": "data/v17/raw/yahoo_VIX_9daf6d621c6d4470.bin",
+    "retrieved_at": "2026-12-18T01:37:06.266266+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1420070400&period2=1797552000&interval=1d&events=history",
+    "observed_on": "2026-12-17",
     "adjusted": false
   },
   "price_XLF": {
-    "sha256": "5bd9aedd748150488cf5ca3458e5b6d4044c73a6257def643127f2413a633a99",
-    "raw_file": "data/v17/raw/yahoo_XLF_5bd9aedd74815048.bin",
-    "retrieved_at": "2026-12-17T02:38:13.509931+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLF?period1=1672531200&period2=1797465600&interval=1d&events=history",
-    "observed_on": "2026-12-16",
-    "adjusted": true
+    "sha256": "5abd4918ee271f963ca56ab82e2c07cf4407b4b41c552ea1c78712e48745373d",
+    "raw_file": "data/v17/raw/yahoo_XLF_5abd4918ee271f96.bin",
+    "retrieved_at": "2026-12-18T01:37:06.662198+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLF?period1=1672531200&period2=1797552000&interval=1d&events=history",
+    "observed_on": "2026-12-17",
+    "adjusted": true,
+    "close_completion": "regularMarketPrice_at_verified_session_close",
+    "regular_market_time": "2026-12-17T21:00:00+00:00",
+    "exchange_close": "2026-12-17T21:00:00+00:00",
+    "note": "Yahoo 当日历史行延迟；用同一响应中经交易所收盘时刻核验的常规时段收盘价补齐。"
   },
   "price_SPY": {
-    "sha256": "e14ca309ed2e3a9dc185dbc1f54ceb53ed24ef2e60f8521b8a992644ae5a7735",
-    "raw_file": "data/v17/raw/yahoo_SPY_e14ca309ed2e3a9d.bin",
-    "retrieved_at": "2026-12-17T02:38:13.493840+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1672531200&period2=1797465600&interval=1d&events=history",
-    "observed_on": "2026-12-16",
-    "adjusted": true
+    "sha256": "21b1798275c925498da1324226bffee98804ad45483a8b52eb667d8d235956e2",
+    "raw_file": "data/v17/raw/yahoo_SPY_21b1798275c92549.bin",
+    "retrieved_at": "2026-12-18T01:37:06.533150+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1672531200&period2=1797552000&interval=1d&events=history",
+    "observed_on": "2026-12-17",
+    "adjusted": true,
+    "close_completion": "regularMarketPrice_at_verified_session_close",
+    "regular_market_time": "2026-12-17T21:00:00+00:00",
+    "exchange_close": "2026-12-17T21:00:00+00:00",
+    "note": "Yahoo 当日历史行延迟；用同一响应中经交易所收盘时刻核验的常规时段收盘价补齐。"
   },
   "price_XLY": {
-    "sha256": "b7f9396030d4000fb5ea380b3e093fdd00a9cea5ec59cb6681aed61c2aa85462",
-    "raw_file": "data/v17/raw/yahoo_XLY_b7f9396030d4000f.bin",
-    "retrieved_at": "2026-12-17T02:38:13.601395+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLY?period1=1672531200&period2=1797465600&interval=1d&events=history",
-    "observed_on": "2026-12-16",
-    "adjusted": true
+    "sha256": "eda20655436e0ce440ac690bfc0bea3485062308ab44099634cf8a792426ea22",
+    "raw_file": "data/v17/raw/yahoo_XLY_eda20655436e0ce4.bin",
+    "retrieved_at": "2026-12-18T01:37:06.576855+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLY?period1=1672531200&period2=1797552000&interval=1d&events=history",
+    "observed_on": "2026-12-17",
+    "adjusted": true,
+    "close_completion": "regularMarketPrice_at_verified_session_close",
+    "regular_market_time": "2026-12-17T21:00:00+00:00",
+    "exchange_close": "2026-12-17T21:00:00+00:00",
+    "note": "Yahoo 当日历史行延迟；用同一响应中经交易所收盘时刻核验的常规时段收盘价补齐。"
   },
   "price_XLI": {
-    "sha256": "e62bcde17d243bd4646e2347cad00a5681cf872bba89477fa02afda7db562a0f",
-    "raw_file": "data/v17/raw/yahoo_XLI_e62bcde17d243bd4.bin",
-    "retrieved_at": "2026-12-17T02:38:13.581679+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLI?period1=1672531200&period2=1797465600&interval=1d&events=history",
-    "observed_on": "2026-12-16",
-    "adjusted": true
+    "sha256": "c07cfa40eb8287f708f01573914358bdde06c8be1c374a4e4f421055db002950",
+    "raw_file": "data/v17/raw/yahoo_XLI_c07cfa40eb8287f7.bin",
+    "retrieved_at": "2026-12-18T01:37:06.666976+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLI?period1=1672531200&period2=1797552000&interval=1d&events=history",
+    "observed_on": "2026-12-17",
+    "adjusted": true,
+    "close_completion": "regularMarketPrice_at_verified_session_close",
+    "regular_market_time": "2026-12-17T21:00:00+00:00",
+    "exchange_close": "2026-12-17T21:00:00+00:00",
+    "note": "Yahoo 当日历史行延迟；用同一响应中经交易所收盘时刻核验的常规时段收盘价补齐。"
   },
   "price_XLB": {
-    "sha256": "27a56f23c7574d819f072db173e168cef40d99baa1ca433bfa8a9d2e90355c2e",
-    "raw_file": "data/v17/raw/yahoo_XLB_27a56f23c7574d81.bin",
-    "retrieved_at": "2026-12-17T02:38:13.642283+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLB?period1=1672531200&period2=1797465600&interval=1d&events=history",
-    "observed_on": "2026-12-16",
-    "adjusted": true
+    "sha256": "265f554fad34520e46fd7542c78125d96ac636a4a5e7dfbe01c7526200b106d6",
+    "raw_file": "data/v17/raw/yahoo_XLB_265f554fad34520e.bin",
+    "retrieved_at": "2026-12-18T01:37:06.684429+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLB?period1=1672531200&period2=1797552000&interval=1d&events=history",
+    "observed_on": "2026-12-17",
+    "adjusted": true,
+    "close_completion": "regularMarketPrice_at_verified_session_close",
+    "regular_market_time": "2026-12-17T21:00:00+00:00",
+    "exchange_close": "2026-12-17T21:00:00+00:00",
+    "note": "Yahoo 当日历史行延迟；用同一响应中经交易所收盘时刻核验的常规时段收盘价补齐。"
   },
   "price_XLP": {
-    "sha256": "ad4ce16c1424636583845170bd957069d99003111e1dcd30f4b211d8bb6e1807",
-    "raw_file": "data/v17/raw/yahoo_XLP_ad4ce16c14246365.bin",
-    "retrieved_at": "2026-12-17T02:38:13.630869+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLP?period1=1672531200&period2=1797465600&interval=1d&events=history",
-    "observed_on": "2026-12-16",
-    "adjusted": true
+    "sha256": "3fe2a6f71001611b657f31d2223f1c69083d070a206f3f2b6884e2219e16f245",
+    "raw_file": "data/v17/raw/yahoo_XLP_3fe2a6f71001611b.bin",
+    "retrieved_at": "2026-12-18T01:37:06.740785+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLP?period1=1672531200&period2=1797552000&interval=1d&events=history",
+    "observed_on": "2026-12-17",
+    "adjusted": true,
+    "close_completion": "regularMarketPrice_at_verified_session_close",
+    "regular_market_time": "2026-12-17T21:00:00+00:00",
+    "exchange_close": "2026-12-17T21:00:00+00:00",
+    "note": "Yahoo 当日历史行延迟；用同一响应中经交易所收盘时刻核验的常规时段收盘价补齐。"
   },
   "price_XLV": {
-    "sha256": "e1d058eccbcb682d7911b9f87d4b578b5f034d0f4a822247952b6f58889d8c44",
-    "raw_file": "data/v17/raw/yahoo_XLV_e1d058eccbcb682d.bin",
-    "retrieved_at": "2026-12-17T02:38:13.693944+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLV?period1=1672531200&period2=1797465600&interval=1d&events=history",
-    "observed_on": "2026-12-16",
-    "adjusted": true
+    "sha256": "8ed2163200c6b9ba26016129a660eb9fbd6db37b1d0d5427432e77ae6bd6a667",
+    "raw_file": "data/v17/raw/yahoo_XLV_8ed2163200c6b9ba.bin",
+    "retrieved_at": "2026-12-18T01:37:06.763173+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLV?period1=1672531200&period2=1797552000&interval=1d&events=history",
+    "observed_on": "2026-12-17",
+    "adjusted": true,
+    "close_completion": "regularMarketPrice_at_verified_session_close",
+    "regular_market_time": "2026-12-17T21:00:00+00:00",
+    "exchange_close": "2026-12-17T21:00:00+00:00",
+    "note": "Yahoo 当日历史行延迟；用同一响应中经交易所收盘时刻核验的常规时段收盘价补齐。"
   },
   "price_XLU": {
-    "sha256": "6eff099b7098d1334de9ad88c4a6770eb4b423c9028eff5e04094d432b673d03",
-    "raw_file": "data/v17/raw/yahoo_XLU_6eff099b7098d133.bin",
-    "retrieved_at": "2026-12-17T02:38:13.712464+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLU?period1=1672531200&period2=1797465600&interval=1d&events=history",
-    "observed_on": "2026-12-16",
-    "adjusted": true
+    "sha256": "69dec8e84fb9763b856d4973a5cfd4ed1976053b5311265ad52c83024b5e4c6f",
+    "raw_file": "data/v17/raw/yahoo_XLU_69dec8e84fb9763b.bin",
+    "retrieved_at": "2026-12-18T01:37:06.791582+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLU?period1=1672531200&period2=1797552000&interval=1d&events=history",
+    "observed_on": "2026-12-17",
+    "adjusted": true,
+    "close_completion": "regularMarketPrice_at_verified_session_close",
+    "regular_market_time": "2026-12-17T21:00:00+00:00",
+    "exchange_close": "2026-12-17T21:00:00+00:00",
+    "note": "Yahoo 当日历史行延迟；用同一响应中经交易所收盘时刻核验的常规时段收盘价补齐。"
   },
   "NFCI": {
-    "sha256": "4e68025193a9eca5c7fb1945c4cff58fc6040da9f549a89fce95d73a07eb3714",
-    "raw_file": "data/v17/raw/fred_NFCI_4e68025193a9eca5.bin",
-    "retrieved_at": "2026-12-17T02:38:13.942529+00:00",
+    "sha256": "847cedbbaa4f3dd31f17784d7109ca79dce64868f34ecc8ea0e372fe7619f9b3",
+    "raw_file": "data/v17/raw/fred_NFCI_847cedbbaa4f3dd3.bin",
+    "retrieved_at": "2026-12-18T01:37:07.144222+00:00",
     "source_url": "https://fred.stlouisfed.org/series/NFCI",
     "observed_on": "2026-12-11",
-    "vintage_asof": "2026-12-16",
+    "vintage_asof": "2026-12-17",
     "released_on": "2026-12-16",
     "release_evidence": {
-      "sha256": "67008fcdbe93e21bce6b23235691e0f0b9b9f609c7878c69c779908380b882b4",
-      "raw_file": "data/v17/raw/release_NFCI_67008fcdbe93e21b.bin",
-      "retrieved_at": "2026-12-17T02:38:14.898486+00:00"
+      "sha256": "1d0ed76c5ebc676f44b6306c07d65278640bd3b77566faa141e95c29b80d90ec",
+      "raw_file": "data/v17/raw/release_NFCI_1d0ed76c5ebc676f.bin",
+      "retrieved_at": "2026-12-18T01:37:08.341687+00:00"
     }
   },
   "CFNAIDIFF": {
-    "sha256": "222de08b7180faa2a475fc08cd592a317edfc88f9e77c5c43040d8718372da38",
-    "raw_file": "data/v17/raw/fred_CFNAIDIFF_222de08b7180faa2.bin",
-    "retrieved_at": "2026-12-17T02:38:13.859315+00:00",
+    "sha256": "ab6cc6e0f1a4f09d1fc0e8d95627321352de1be66797b832df0ecd8e8bd580b8",
+    "raw_file": "data/v17/raw/fred_CFNAIDIFF_ab6cc6e0f1a4f09d.bin",
+    "retrieved_at": "2026-12-18T01:37:06.958232+00:00",
     "source_url": "https://fred.stlouisfed.org/series/CFNAIDIFF",
     "observed_on": "2026-10-01",
-    "vintage_asof": "2026-12-16",
+    "vintage_asof": "2026-12-17",
     "released_on": "2026-11-23",
     "release_evidence": {
-      "sha256": "51f0acb958d6d88f895cb23f3ac91bf80681f52baf4202f3fcc41e54e9d2b28a",
-      "raw_file": "data/v17/raw/release_CFNAIDIFF_51f0acb958d6d88f.bin",
-      "retrieved_at": "2026-12-17T02:38:14.592202+00:00"
+      "sha256": "c06aca832b30d0cd82d22f3fd00ac4d6e584e239525fd3d276b8d6462a5843de",
+      "raw_file": "data/v17/raw/release_CFNAIDIFF_c06aca832b30d0cd.bin",
+      "retrieved_at": "2026-12-18T01:37:07.640233+00:00"
     }
   },
   "PERMIT": {
-    "sha256": "374688358caee5ffe5ba78fc2b8faa580b3d6db1e7bf30ef15acf7837b4a4659",
-    "raw_file": "data/v17/raw/fred_PERMIT_374688358caee5ff.bin",
-    "retrieved_at": "2026-12-17T02:38:13.878318+00:00",
+    "sha256": "320f0bd49365f123e6a7bfb337c7aa1ba481e13a639020597d0dc0f7af747a24",
+    "raw_file": "data/v17/raw/fred_PERMIT_320f0bd49365f123.bin",
+    "retrieved_at": "2026-12-18T01:37:06.956020+00:00",
     "source_url": "https://fred.stlouisfed.org/series/PERMIT",
     "observed_on": "2026-10-01",
-    "vintage_asof": "2026-12-16",
+    "vintage_asof": "2026-12-17",
     "released_on": "2026-11-18",
     "release_evidence": {
-      "sha256": "d9e724de570f4c879ce5c721af4671e9c9b4b61c0016b74e841f2283a50d4c8e",
-      "raw_file": "data/v17/raw/release_PERMIT_d9e724de570f4c87.bin",
-      "retrieved_at": "2026-12-17T02:38:14.210909+00:00"
+      "sha256": "df84f2670508d19c258402c3127e9aebb549eb51e41b59bc6b4080a45726b085",
+      "raw_file": "data/v17/raw/release_PERMIT_df84f2670508d19c.bin",
+      "retrieved_at": "2026-12-18T01:37:07.721791+00:00"
     }
   },
   "CPIAUCSL": {
-    "sha256": "914b78f8b564b56537ebd586bfe102694d2186ce06fe192e5f9bccfb0538bb5d",
-    "raw_file": "data/v17/raw/fred_CPIAUCSL_914b78f8b564b565.bin",
-    "retrieved_at": "2026-12-17T02:38:13.937170+00:00",
+    "sha256": "812f083caf51397159362cd93814eb1b4d67168e8d2c6a279014fd10ccc93845",
+    "raw_file": "data/v17/raw/fred_CPIAUCSL_812f083caf513971.bin",
+    "retrieved_at": "2026-12-18T01:37:06.960225+00:00",
     "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
     "observed_on": "2026-11-01",
-    "vintage_asof": "2026-12-16",
+    "vintage_asof": "2026-12-17",
     "released_on": "2026-12-10",
     "release_evidence": {
-      "sha256": "57aa7b74ebeec494fba684e0c77748f0c41e4bcac93a65c916115986a7c8bdb8",
-      "raw_file": "data/v17/raw/release_CPIAUCSL_57aa7b74ebeec494.bin",
-      "retrieved_at": "2026-12-17T02:38:14.169436+00:00"
+      "sha256": "91d80164765625d06d490c00fd5991b517c9ddd217bf573bd51c8fe8fec9b8d5",
+      "raw_file": "data/v17/raw/release_CPIAUCSL_91d80164765625d0.bin",
+      "retrieved_at": "2026-12-18T01:37:07.216208+00:00"
     }
   },
   "DGS10": {
-    "sha256": "5d9030a0a858fd071ebff6044c550ba37fa037757b955f45b554a7d58905027e",
-    "raw_file": "data/v17/raw/fred_DGS10_5d9030a0a858fd07.bin",
-    "retrieved_at": "2026-12-17T02:38:14.251385+00:00",
+    "sha256": "f5ee2615da3633820fc4d62fb632027a8c8169f90138f0b6ba3092a165182409",
+    "raw_file": "data/v17/raw/fred_DGS10_f5ee2615da363382.bin",
+    "retrieved_at": "2026-12-18T01:37:07.099352+00:00",
     "source_url": "https://fred.stlouisfed.org/series/DGS10",
-    "observed_on": "2026-12-15",
-    "vintage_asof": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "vintage_asof": "2026-12-17"
   },
   "DGS2": {
-    "sha256": "4bbb7e7f63f532a929d7f05e3df70aa531790f4ed7db5b61f7306e74377f403a",
-    "raw_file": "data/v17/raw/fred_DGS2_4bbb7e7f63f532a9.bin",
-    "retrieved_at": "2026-12-17T02:38:14.465677+00:00",
+    "sha256": "76a28b5cdbdfe282f3b32b627c02b18714751b7434fffcc634d79b1a111c68d0",
+    "raw_file": "data/v17/raw/fred_DGS2_76a28b5cdbdfe282.bin",
+    "retrieved_at": "2026-12-18T01:37:07.375796+00:00",
     "source_url": "https://fred.stlouisfed.org/series/DGS2",
-    "observed_on": "2026-12-15",
-    "vintage_asof": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "vintage_asof": "2026-12-17"
   },
   "DCPF3M": {
-    "sha256": "7a800de791edc6496f3a08d5ab5e2e2e0b5d11a5d79881fb94a559b340c26930",
-    "raw_file": "data/v17/raw/fred_DCPF3M_7a800de791edc649.bin",
-    "retrieved_at": "2026-12-17T02:38:14.503466+00:00",
+    "sha256": "9d24e48d56b1920ad25b544a6b60b3575e9d579e2ea7ddda19528ba62ee526c2",
+    "raw_file": "data/v17/raw/fred_DCPF3M_9d24e48d56b1920a.bin",
+    "retrieved_at": "2026-12-18T01:37:07.802845+00:00",
     "source_url": "https://fred.stlouisfed.org/series/DCPF3M",
-    "observed_on": "2026-12-15",
-    "vintage_asof": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "vintage_asof": "2026-12-17"
   },
   "DTB3": {
-    "sha256": "9941121974e0f7c6da4b918167097989b570a71fe5f1cbebb5201dbd5160ed06",
-    "raw_file": "data/v17/raw/fred_DTB3_9941121974e0f7c6.bin",
-    "retrieved_at": "2026-12-17T02:38:14.667472+00:00",
+    "sha256": "778ddfb638fb04e3c7889ac5c82ea7e91955d89f7a25afc98acc9d2cf777f481",
+    "raw_file": "data/v17/raw/fred_DTB3_778ddfb638fb04e3.bin",
+    "retrieved_at": "2026-12-18T01:37:07.745752+00:00",
     "source_url": "https://fred.stlouisfed.org/series/DTB3",
-    "observed_on": "2026-12-15",
-    "vintage_asof": "2026-12-16"
+    "observed_on": "2026-12-16",
+    "vintage_asof": "2026-12-17"
   }
 }

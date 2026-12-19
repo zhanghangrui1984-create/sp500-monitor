@@ -993,5 +993,18 @@
     "sha256": "37c28c2bcd3f41ba95005195d4ff5373f0637a5a86eae63b112664435d9a1119",
     "raw_file": "data/v17/raw/factset_20261211_37c28c2bcd3f41ba.bin",
     "retrieved_at": "2026-12-12T11:54:55.431002+00:00"
+  },
+  {
+    "report_id": "FactSet_2026-12-18",
+    "published_on": "2026-12-18",
+    "data_asof": "2026-12-17",
+    "pe_reported": 16.9,
+    "horizon": "forward_12_months",
+    "eps_method": "price_divided_by_rounded_forward_pe",
+    "source_url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826.pdf",
+    "asof_basis": "accepted_report_prior_equity_close_convention",
+    "sha256": "d9b8827293ea2080c8c1053fdb143c469e2feab3027dbc9c6ac599e9284a026f",
+    "raw_file": "data/v17/raw/factset_20261218_d9b8827293ea2080.bin",
+    "retrieved_at": "2026-12-19T01:28:32.143050+00:00"
   }
 ]

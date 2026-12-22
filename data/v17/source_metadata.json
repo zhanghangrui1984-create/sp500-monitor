@@ -1,178 +1,178 @@
 {
   "price_^GSPC": {
-    "sha256": "4fc8850bc748643c7c16b9ad84f3ee9254d813bebe68c8feb46de70edba616d5",
-    "raw_file": "data/v17/raw/yahoo_GSPC_4fc8850bc748643c.bin",
-    "retrieved_at": "2026-12-21T01:25:46.883788+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1672531200&period2=1797638400&interval=1d&events=history",
-    "observed_on": "2026-12-18",
+    "sha256": "ffa5b37ce1fb0ffcd0b7b0780ef4a927c67dfcc09dfe9e2d0ce3d4810043fb85",
+    "raw_file": "data/v17/raw/yahoo_GSPC_ffa5b37ce1fb0ffc.bin",
+    "retrieved_at": "2026-12-22T03:25:28.795521+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1672531200&period2=1797897600&interval=1d&events=history",
+    "observed_on": "2026-12-21",
     "adjusted": false
   },
   "price_^NDX": {
-    "sha256": "16971f8fbdacc2c7e5ad664286f91dee6e3f1343640176e1b5787d4a69f4b25b",
-    "raw_file": "data/v17/raw/yahoo_NDX_16971f8fbdacc2c7.bin",
-    "retrieved_at": "2026-12-21T01:25:46.942866+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?period1=1672531200&period2=1797638400&interval=1d&events=history",
-    "observed_on": "2026-12-18",
+    "sha256": "00efecf85d9486a04be149384833fe0ae6b2198b0c0abce3a4146c39d87db08e",
+    "raw_file": "data/v17/raw/yahoo_NDX_00efecf85d9486a0.bin",
+    "retrieved_at": "2026-12-22T03:25:28.819906+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?period1=1672531200&period2=1797897600&interval=1d&events=history",
+    "observed_on": "2026-12-21",
     "adjusted": false
   },
   "price_^VIX": {
-    "sha256": "817b02d29abce6d907a2df2bb2d8d9c05e66758d727639bcbb9d8ac4f67ccab4",
-    "raw_file": "data/v17/raw/yahoo_VIX_817b02d29abce6d9.bin",
-    "retrieved_at": "2026-12-21T01:25:46.927693+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1420070400&period2=1797638400&interval=1d&events=history",
-    "observed_on": "2026-12-18",
+    "sha256": "0b7f21412462844309e8c4936c6f94279f1dbeab4a75c188c16a52909964c7fc",
+    "raw_file": "data/v17/raw/yahoo_VIX_0b7f214124628443.bin",
+    "retrieved_at": "2026-12-22T03:25:28.837938+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1420070400&period2=1797897600&interval=1d&events=history",
+    "observed_on": "2026-12-21",
     "adjusted": false
   },
   "price_XLF": {
-    "sha256": "0157549f4174cad0f90d9db2c8a97275ad919308493a30e82bd7b09192fa8a69",
-    "raw_file": "data/v17/raw/yahoo_XLF_0157549f4174cad0.bin",
-    "retrieved_at": "2026-12-21T01:25:46.938384+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLF?period1=1672531200&period2=1797638400&interval=1d&events=history",
-    "observed_on": "2026-12-18",
+    "sha256": "cd1c7588cb4de80f0cbe30012667893644e22145bc1e63b308b86336edc05358",
+    "raw_file": "data/v17/raw/yahoo_XLF_cd1c7588cb4de80f.bin",
+    "retrieved_at": "2026-12-22T03:25:28.857992+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLF?period1=1672531200&period2=1797897600&interval=1d&events=history",
+    "observed_on": "2026-12-21",
     "adjusted": true
   },
   "price_SPY": {
-    "sha256": "4c565bc777b04e97165394ae6ee234f1428a04c2c092afa05dc9caa6d131d37f",
-    "raw_file": "data/v17/raw/yahoo_SPY_4c565bc777b04e97.bin",
-    "retrieved_at": "2026-12-21T01:25:46.894567+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1672531200&period2=1797638400&interval=1d&events=history",
-    "observed_on": "2026-12-18",
+    "sha256": "559c0b38ed21e447eb740f2c653e3314a0b075f2dcb8d729f31d7ce1771f46ba",
+    "raw_file": "data/v17/raw/yahoo_SPY_559c0b38ed21e447.bin",
+    "retrieved_at": "2026-12-22T03:25:28.916286+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1672531200&period2=1797897600&interval=1d&events=history",
+    "observed_on": "2026-12-21",
     "adjusted": true
   },
   "price_XLY": {
-    "sha256": "28399a5d10c9433531ec95d5b6f5ae46193fd0041fbdd491af4f3d447ba582ff",
-    "raw_file": "data/v17/raw/yahoo_XLY_28399a5d10c94335.bin",
-    "retrieved_at": "2026-12-21T01:25:47.076373+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLY?period1=1672531200&period2=1797638400&interval=1d&events=history",
-    "observed_on": "2026-12-18",
+    "sha256": "b1a180d552010b3fc488ce661b4a60d2a218aebd1a2633611e406954a59b84a0",
+    "raw_file": "data/v17/raw/yahoo_XLY_b1a180d552010b3f.bin",
+    "retrieved_at": "2026-12-22T03:25:28.924747+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLY?period1=1672531200&period2=1797897600&interval=1d&events=history",
+    "observed_on": "2026-12-21",
     "adjusted": true
   },
   "price_XLI": {
-    "sha256": "9df240dd5bb88cba116c5a8eacbdfe9158b74b1d5954fef06d5443cabaeb0eba",
-    "raw_file": "data/v17/raw/yahoo_XLI_9df240dd5bb88cba.bin",
-    "retrieved_at": "2026-12-21T01:25:47.013937+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLI?period1=1672531200&period2=1797638400&interval=1d&events=history",
-    "observed_on": "2026-12-18",
+    "sha256": "528ccd80b498d971d2f9b6b35a32a5e36cb3f3d8fe4b17940466da6f8f426a9a",
+    "raw_file": "data/v17/raw/yahoo_XLI_528ccd80b498d971.bin",
+    "retrieved_at": "2026-12-22T03:25:28.950973+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLI?period1=1672531200&period2=1797897600&interval=1d&events=history",
+    "observed_on": "2026-12-21",
     "adjusted": true
   },
   "price_XLB": {
-    "sha256": "4ff2bbd83f6c954c7303bc9b81247f48c47f1ef4f6c109673430b819ceed32ed",
-    "raw_file": "data/v17/raw/yahoo_XLB_4ff2bbd83f6c954c.bin",
-    "retrieved_at": "2026-12-21T01:25:47.060679+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLB?period1=1672531200&period2=1797638400&interval=1d&events=history",
-    "observed_on": "2026-12-18",
+    "sha256": "a4afa3e3b01edde27c865e6988afb1d45db835583e92cefd7c189423eaed1953",
+    "raw_file": "data/v17/raw/yahoo_XLB_a4afa3e3b01edde2.bin",
+    "retrieved_at": "2026-12-22T03:25:28.998154+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLB?period1=1672531200&period2=1797897600&interval=1d&events=history",
+    "observed_on": "2026-12-21",
     "adjusted": true
   },
   "price_XLP": {
-    "sha256": "3f0bb2655ab9677dbb679d95449fcdab0b294509ab6fa51dc23a376e826cab97",
-    "raw_file": "data/v17/raw/yahoo_XLP_3f0bb2655ab9677d.bin",
-    "retrieved_at": "2026-12-21T01:25:47.079588+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLP?period1=1672531200&period2=1797638400&interval=1d&events=history",
-    "observed_on": "2026-12-18",
+    "sha256": "d4ce882d4084316b8f8c49c00213a7afe811fa67ae29f95cee9c572cdbe446a7",
+    "raw_file": "data/v17/raw/yahoo_XLP_d4ce882d4084316b.bin",
+    "retrieved_at": "2026-12-22T03:25:28.974345+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLP?period1=1672531200&period2=1797897600&interval=1d&events=history",
+    "observed_on": "2026-12-21",
     "adjusted": true
   },
   "price_XLV": {
-    "sha256": "e720d9ea5f74ce0785b8a7debe3ddbeaddd051b0258fb340ab6ae17e6e086fd9",
-    "raw_file": "data/v17/raw/yahoo_XLV_e720d9ea5f74ce07.bin",
-    "retrieved_at": "2026-12-21T01:25:47.091911+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLV?period1=1672531200&period2=1797638400&interval=1d&events=history",
-    "observed_on": "2026-12-18",
+    "sha256": "ea49d7fa5e2771ae2c1a3a7682dd7464e67eb5f0786a8d28651a1c9813342ccd",
+    "raw_file": "data/v17/raw/yahoo_XLV_ea49d7fa5e2771ae.bin",
+    "retrieved_at": "2026-12-22T03:25:29.060356+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLV?period1=1672531200&period2=1797897600&interval=1d&events=history",
+    "observed_on": "2026-12-21",
     "adjusted": true
   },
   "price_XLU": {
-    "sha256": "316f4fc1ac5c1f40deba5c0ced2344cdaf22587d77e4a8897db906037aa2e91f",
-    "raw_file": "data/v17/raw/yahoo_XLU_316f4fc1ac5c1f40.bin",
-    "retrieved_at": "2026-12-21T01:25:47.234466+00:00",
-    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLU?period1=1672531200&period2=1797638400&interval=1d&events=history",
-    "observed_on": "2026-12-18",
+    "sha256": "e09c5d910edd0f6c4401e7d35b021dcdaa0009c6fbb29b883568410c4e5bf544",
+    "raw_file": "data/v17/raw/yahoo_XLU_e09c5d910edd0f6c.bin",
+    "retrieved_at": "2026-12-22T03:25:29.051553+00:00",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLU?period1=1672531200&period2=1797897600&interval=1d&events=history",
+    "observed_on": "2026-12-21",
     "adjusted": true
   },
   "NFCI": {
-    "sha256": "97c974d1f7e90a36b6479ee993002eddb7338ac4a97b3a2a817535922d0c9994",
-    "raw_file": "data/v17/raw/fred_NFCI_97c974d1f7e90a36.bin",
-    "retrieved_at": "2026-12-21T01:25:47.445441+00:00",
+    "sha256": "9a3f58279eb5bfdca9af136251025641540bcc06f30fd83530b84793e11c6bb6",
+    "raw_file": "data/v17/raw/fred_NFCI_9a3f58279eb5bfdc.bin",
+    "retrieved_at": "2026-12-22T03:25:29.435408+00:00",
     "source_url": "https://fred.stlouisfed.org/series/NFCI",
     "observed_on": "2026-12-11",
-    "vintage_asof": "2026-12-18",
+    "vintage_asof": "2026-12-21",
     "released_on": "2026-12-16",
     "release_evidence": {
-      "sha256": "3d62a20397bdf22db04a1130ecd1a6bb89cbeaecbb0a8465c577482282d0d9c4",
-      "raw_file": "data/v17/raw/release_NFCI_3d62a20397bdf22d.bin",
-      "retrieved_at": "2026-12-21T01:25:48.410932+00:00"
+      "sha256": "dc8734b6d7132b36819c3498e6088ebe4bfc59087bb7bcbdaed02a436d456b4f",
+      "raw_file": "data/v17/raw/release_NFCI_dc8734b6d7132b36.bin",
+      "retrieved_at": "2026-12-22T03:25:30.300694+00:00"
     }
   },
   "CFNAIDIFF": {
-    "sha256": "926a31c5908cc643e1c85f77a7640b3e07bd222da9744edbf92e8452eb43d064",
-    "raw_file": "data/v17/raw/fred_CFNAIDIFF_926a31c5908cc643.bin",
-    "retrieved_at": "2026-12-21T01:25:47.332927+00:00",
+    "sha256": "41498df8f233c1a8fed84cfde7f132362c39486edd83e2cd4103989e02eda5f4",
+    "raw_file": "data/v17/raw/fred_CFNAIDIFF_41498df8f233c1a8.bin",
+    "retrieved_at": "2026-12-22T03:25:29.237829+00:00",
     "source_url": "https://fred.stlouisfed.org/series/CFNAIDIFF",
     "observed_on": "2026-10-01",
-    "vintage_asof": "2026-12-18",
+    "vintage_asof": "2026-12-21",
     "released_on": "2026-11-23",
     "release_evidence": {
-      "sha256": "a1b36faf43e3ef1cf6bcd910e3295819948286f68f4eea1af5c1d3c19b443b95",
-      "raw_file": "data/v17/raw/release_CFNAIDIFF_a1b36faf43e3ef1c.bin",
-      "retrieved_at": "2026-12-21T01:25:48.252099+00:00"
+      "sha256": "aec9a6fe29a1e3e2b1dd9d653920d247064767eb3e406606761eab1c2fda000e",
+      "raw_file": "data/v17/raw/release_CFNAIDIFF_aec9a6fe29a1e3e2.bin",
+      "retrieved_at": "2026-12-22T03:25:29.494337+00:00"
     }
   },
   "PERMIT": {
-    "sha256": "33efe1abddcb4abddfda24e2ff9f7538fb25f1c7f3d2f61467fb6f883001f118",
-    "raw_file": "data/v17/raw/fred_PERMIT_33efe1abddcb4abd.bin",
-    "retrieved_at": "2026-12-21T01:25:47.312712+00:00",
+    "sha256": "967d459395594be48c7c58cacf92d17f01a2495695a61abb40c93ef2396207fd",
+    "raw_file": "data/v17/raw/fred_PERMIT_967d459395594be4.bin",
+    "retrieved_at": "2026-12-22T03:25:29.229563+00:00",
     "source_url": "https://fred.stlouisfed.org/series/PERMIT",
     "observed_on": "2026-11-01",
-    "vintage_asof": "2026-12-18",
+    "vintage_asof": "2026-12-21",
     "released_on": "2026-12-17",
     "release_evidence": {
-      "sha256": "8a1bf0d1454c7e0e076ad602ad933c33c884475444174834367193f2fc1888a7",
-      "raw_file": "data/v17/raw/release_PERMIT_8a1bf0d1454c7e0e.bin",
-      "retrieved_at": "2026-12-21T01:25:47.611749+00:00"
+      "sha256": "f72fa96c9683831fb1e2614a9ac4162adc04eda7ad3f204eaefcc035c9aa9852",
+      "raw_file": "data/v17/raw/release_PERMIT_f72fa96c9683831f.bin",
+      "retrieved_at": "2026-12-22T03:25:29.462326+00:00"
     }
   },
   "CPIAUCSL": {
-    "sha256": "fc5c6da82691847d39df95cc5081e77b284f52ca90e3cdfea2376797a5207137",
-    "raw_file": "data/v17/raw/fred_CPIAUCSL_fc5c6da82691847d.bin",
-    "retrieved_at": "2026-12-21T01:25:47.353042+00:00",
+    "sha256": "daf40d2f1f6664ec615fbaa68f401f2d51cebf902bb81f5fc89a145cb806bf98",
+    "raw_file": "data/v17/raw/fred_CPIAUCSL_daf40d2f1f6664ec.bin",
+    "retrieved_at": "2026-12-22T03:25:29.440519+00:00",
     "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
     "observed_on": "2026-11-01",
-    "vintage_asof": "2026-12-18",
+    "vintage_asof": "2026-12-21",
     "released_on": "2026-12-10",
     "release_evidence": {
-      "sha256": "ca130a4d287f7fc1eaa0486a0a22b690d8765625404eec743be9746b8c07d900",
-      "raw_file": "data/v17/raw/release_CPIAUCSL_ca130a4d287f7fc1.bin",
-      "retrieved_at": "2026-12-21T01:25:47.689640+00:00"
+      "sha256": "8f4713cd994df578e0ac944d6a42aa8c320bc911c6b41a27976eb72488aeac00",
+      "raw_file": "data/v17/raw/release_CPIAUCSL_8f4713cd994df578.bin",
+      "retrieved_at": "2026-12-22T03:25:29.784595+00:00"
     }
   },
   "DGS10": {
-    "sha256": "e1779708add5db668d6eb76c034b8ed1fe6fb2687ebc445b34b3c84a7db31a82",
-    "raw_file": "data/v17/raw/fred_DGS10_e1779708add5db66.bin",
-    "retrieved_at": "2026-12-21T01:25:47.537169+00:00",
+    "sha256": "fe04a4dba4025b37909da438d8991e4d28b36911564901554a85d4002330e50e",
+    "raw_file": "data/v17/raw/fred_DGS10_fe04a4dba4025b37.bin",
+    "retrieved_at": "2026-12-22T03:25:29.367632+00:00",
     "source_url": "https://fred.stlouisfed.org/series/DGS10",
-    "observed_on": "2026-12-17",
-    "vintage_asof": "2026-12-18"
+    "observed_on": "2026-12-18",
+    "vintage_asof": "2026-12-21"
   },
   "DGS2": {
-    "sha256": "7b247a4a4e2c209d5f7dcec8a58fac673f3f977c9b0c7403f09222b9638bdb3c",
-    "raw_file": "data/v17/raw/fred_DGS2_7b247a4a4e2c209d.bin",
-    "retrieved_at": "2026-12-21T01:25:47.919196+00:00",
+    "sha256": "ec88773263b9b3e4d2b3baf1b7145c55ff5e5e201d2708f3fca5fe5fdd72ecc5",
+    "raw_file": "data/v17/raw/fred_DGS2_ec88773263b9b3e4.bin",
+    "retrieved_at": "2026-12-22T03:25:29.746900+00:00",
     "source_url": "https://fred.stlouisfed.org/series/DGS2",
-    "observed_on": "2026-12-17",
-    "vintage_asof": "2026-12-18"
+    "observed_on": "2026-12-18",
+    "vintage_asof": "2026-12-21"
   },
   "DCPF3M": {
-    "sha256": "b8adbc14cf5285c78ffb16df4eaea0f8a0c55bfa275eaf72d9fec18917645e64",
-    "raw_file": "data/v17/raw/fred_DCPF3M_b8adbc14cf5285c7.bin",
-    "retrieved_at": "2026-12-21T01:25:47.947262+00:00",
+    "sha256": "5f21fcc929449584b45967aae129daa3f45c19471a382155cfcc10cf2344eb3b",
+    "raw_file": "data/v17/raw/fred_DCPF3M_5f21fcc929449584.bin",
+    "retrieved_at": "2026-12-22T03:25:29.770413+00:00",
     "source_url": "https://fred.stlouisfed.org/series/DCPF3M",
     "observed_on": "2026-12-17",
-    "vintage_asof": "2026-12-18"
+    "vintage_asof": "2026-12-21"
   },
   "DTB3": {
-    "sha256": "8222c5bdac47691c144703df9423062836e2931b302e813016c70b51ecedf5e2",
-    "raw_file": "data/v17/raw/fred_DTB3_8222c5bdac47691c.bin",
-    "retrieved_at": "2026-12-21T01:25:48.049596+00:00",
+    "sha256": "3dc7f3e607c74bea733f5c78d0fd0cd44bf19e1f20b169b1a134fd60e23ae441",
+    "raw_file": "data/v17/raw/fred_DTB3_3dc7f3e607c74bea.bin",
+    "retrieved_at": "2026-12-22T03:25:29.810247+00:00",
     "source_url": "https://fred.stlouisfed.org/series/DTB3",
-    "observed_on": "2026-12-17",
-    "vintage_asof": "2026-12-18"
+    "observed_on": "2026-12-18",
+    "vintage_asof": "2026-12-21"
   }
 }

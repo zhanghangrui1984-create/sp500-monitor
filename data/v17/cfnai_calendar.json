@@ -54,7 +54,7 @@
     }
   ],
   "source_url": "https://www.chicagofed.org/research/data/data-release-calendar",
-  "sha256": "f9365479f92df71fa5a092185d7902f4f47b73ee06b34f0609d0fe65b7302131",
-  "raw_file": "data/v17/raw/cfnai_calendar_f9365479f92df71f.bin",
-  "retrieved_at": "2026-12-22T03:25:30.733242+00:00"
+  "sha256": "a4c8c8a1e1f97898fee12e6c3c5b6d9da351b7e51a7cf773a77e63352659af46",
+  "raw_file": "data/v17/raw/cfnai_calendar_a4c8c8a1e1f97898.bin",
+  "retrieved_at": "2026-12-23T02:40:59.962815+00:00"
 }

@@ -418,5 +418,11 @@
     "receiver_masked": "zha***@gmail.com",
     "subject": "【标普500 v17·日报】2026-12-22 ",
     "sent_at": "2026-12-23T02:41:06.040591+00:00"
+  },
+  "2026-12-24_2026-12-23_hybrid-pe-split-financial-exit-v17-20261016_ok": {
+    "smtp_accepted": true,
+    "receiver_masked": "zha***@gmail.com",
+    "subject": "【标普500 v17·日报】2026-12-23 ",
+    "sent_at": "2026-12-24T02:50:41.531503+00:00"
   }
 }
